@@ -16,19 +16,22 @@ function CustomerDetails({ customer }) {
           </Col>
           <Col md={9} lg={10}>
             <p className="eyebrow mb-2">Fiche selectionnee</p>
-            <h2 className="h3 mb-3">
-              {firstName} {lastName}
-            </h2>
+            <div className="details-heading mb-3">
+              <h2 className="h3 mb-2">
+                {firstName} {lastName}
+              </h2>
+              <span className="details-chip">Client selectionne</span>
+            </div>
             <div className="details-grid">
-              <div>
+              <div className="details-item">
                 <span className="details-label">Metier</span>
                 <p className="mb-0">{job}</p>
               </div>
-              <div>
+              <div className="details-item">
                 <span className="details-label">Telephone</span>
                 <p className="mb-0">{phone}</p>
               </div>
-              <div>
+              <div className="details-item">
                 <span className="details-label">Email</span>
                 <p className="mb-0">{email}</p>
               </div>

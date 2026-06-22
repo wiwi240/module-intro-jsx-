@@ -7,13 +7,15 @@ function App() {
 
   return (
     <main className="app-shell">
-      <Container className="py-4 py-md-5">
-        <header className="mb-4">
+      <div className="app-shell-glow app-shell-glow-left" aria-hidden="true" />
+      <div className="app-shell-glow app-shell-glow-right" aria-hidden="true" />
+      <Container className="py-4 py-md-5 app-container">
+        <header className="mb-4 app-header">
           <p className="eyebrow">Merchant Contact</p>
-          <h1 className="display-6 fw-bold mb-3">Profils clients</h1>
-          <p className="lead text-secondary mb-0 app-intro">
-            Une centaine de clients affiches sous forme de cartes, avec actions
-            rapides et details au clic.
+          <h1 className="app-title mb-3">Profils clients</h1>
+          <p className="lead mb-0 app-intro">
+            Une centaine de clients affiches sous forme de cartes, avec un
+            affichage detaille au clic.
           </p>
         </header>
 
